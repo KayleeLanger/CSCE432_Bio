@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Kaylee Langer HCI Bio</title>
+  <link rel="stylesheet" href="bio.css" >
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="name">Kaylee Langer</h1>
+      
+      <!-- Decorative image -->
+      <div class="header-divider-wrap" aria-hidden="true">
+        <img class="header-divider" src="divider.svg" alt="" >
+      </div>
+
+      <p class="subtitle">
+        Computer Engineering @ Texas A&M | Class of '26 | 4th Year Senior
+      </p>
+
+      <div class="chips">
+        <span class="chip">User-Centered Design</span>
+        <span class="chip">UI/UX</span>
+        <span class="chip">Embedded Projects</span>
+      </div>
+
+      <nav class="top-nav" aria-label="Page links">
+        <a class="nav-link" href="#main">My Bio</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link" href="https://docs.google.com/document/d/10nTEkUx4IVWT_oC9CfM5BCgIWGQVcWJRhelf6fSZpuw/edit?tab=t.0">Class Bio Links</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="grid">
+      <!-- Photo/quick info -->
+      <section class="card photo-card" aria-labelledby="photo-title">
+        <div class="card-header">
+          <h2 id="photo-title" class="card-title">That's me!</h2>
+        </div>
+
+        <figure class="photo-wrap">
+          <img class="photo" src="kaylee.jpg" alt="Photo of Kaylee Langer" >
+          <figcaption class="caption">
+            If you see me in class, feel free to say howdy!
+          </figcaption>
+        </figure>
+
+        <h3 class="subhead">At a glance</h3>
+
+        <dl class="mini-list">
+          <div class="mini-item">
+            <dt class="mini-label">Classification</dt>
+            <dd class="mini-value">4th Year Senior</dd>
+          </div>
+
+          <div class="mini-item">
+            <dt class="mini-label">Major</dt>
+            <dd class="mini-value">Computer Engineering</dd>
+          </div>
+
+          <div class="mini-item">
+            <dt class="mini-label">Graduation</dt>
+            <dd class="mini-value">Spring 2026</dd>
+          </div>
+        </dl>
+    </section>
+
+      <!-- Bio -->
+      <section class="card story-card" aria-labelledby="story-title">
+        <div class="card-header">
+          <h2 id="story-title" class="card-title">About Me</h2>
+        </div>
+
+        <div class="story">
+          <p>
+            Howdy! I'm Kaylee Langer, and I like creating systems that not only work properly,
+            but also feel <em>intuitive</em> to the people using them, especially when the design is <strong>accessible</strong>.
+          </p>
+
+          <p>
+            Within my capstone project, I've been developing the mobile app subsystem for an ECEN lab kit project
+            where students use a mobile app to interact with their individual labkits to control a multimeter, power supply, signal generator, and even an oscilloscope.
+            Through this project, my interest in Human-Computer Interaction has really blossomed. I have been able to
+            directly control the user experience, and also design the UI from the ground up. This is also all between
+            the intersection of software and hardware, which is where my passion truely lies.
+          </p>
+
+          <p>
+            Outside of class, I enjoy riding my motorcycle, playing video games, and hanging out
+            with my Maine Coon, Zephyr. He definetly keeps me busy with all of his antics. A project group I would
+            enjoy would likely include at least one of these topics in some form or fashion (even if we just discuss them occasionally!)
+          </p>
+        </div>
+
+        <figure class="pet-photo">
+          <img class="pet-img" src="zephyr.jpg" alt="Zephyr the Maine Coon cat laying down on a bed" >
+          <figcaption class="caption">Zephyr (my Maine Coon)</figcaption>
+        </figure>
+
+        <aside class="callout" role="note" aria-label="Team vibes">
+          <h3 class="callout-title">Team up vibe check :)</h3>
+          <p class="callout-text">
+            If you like working on embedded technology, care about good design, or enjoy making tech less frustrating,
+            we would probably work well together.
+          </p>
+        </aside>
+
+        <!-- Contact/form -->
+        <section id="contact" class="contact-box" aria-labelledby="contact-title">
+          <h2 id="contact-title" class="section-title">Contact Me</h2>
+
+          <ul class="contact-list">
+            <li><a href="mailto:klanger@tamu.edu">Email: klanger@tamu.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/kaylee-langer/">LinkedIn: Kaylee Langer</a></li>
+            <li><a href="https://github.com/KayleeLanger">GitHub: KayleeLanger</a></li>
+          </ul>
+
+          <form class="contact-form" action="mailto:klanger@tamu.edu" method="post" enctype="text/plain">
+            <fieldset>
+              <legend>Send me a message!</legend>
+
+              <div class="form-row">
+                <label for="senderName">Your name</label>
+                <input id="senderName" name="name" type="text" autocomplete="name" required >
+              </div>
+
+              <div class="form-row">
+                <label for="senderEmail">Your email</label>
+                <input id="senderEmail" name="email" type="email" autocomplete="email" required >
+              </div>
+
+              <div class="form-row">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Choose one</option>
+                  <option value="Accessibility">Accessibility</option>
+                  <option value="UI/UX">UI/UX</option>
+                  <option value="Embedded">Embedded Hardware</option>
+                  <option value="Team Project">Other</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+
+              <button type="submit" class="btn">Open email draft</button>
+            </fieldset>
+          </form>
+        </section>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
